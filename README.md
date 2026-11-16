@@ -2,7 +2,7 @@
 
 ## Documented, tested detection rules for newly disclosed vulnerabilities
 
-Medina Telemetry Systems tracks newly disclosed and actively exploited vulnerabilities every day, and turns the ones that matter into detection rules for SIEMs and network sensors. Every rule is proven against test samples and documented, so the analysts who receive its alerts know exactly what it detects, and why. The rules are free to use under the Detection Rule License.
+Medina Telemetry Systems tracks newly disclosed and actively exploited vulnerabilities every day, and turns the ones that matter into detection rules for SIEMs and network sensors. Every rule is proven against test samples and documented, so the analysts who receive its alerts know exactly what it detects, and why. The rules are free to use under the Detection Rule License. We also publish threat intelligence reports: profiles of active threat groups and a weekly summary of what is being exploited.
 
 ## What we publish
 
@@ -11,8 +11,11 @@ Medina Telemetry Systems tracks newly disclosed and actively exploited vulnerabi
 | **Detection rules** | Sigma, Suricata and YARA rules, with conversions for Splunk, Microsoft Sentinel and Elastic |
 | **Rule cards** | The rationale, source evidence, false-positive notes and test evidence behind each rule |
 | **Advisories** | Plain-English guidance for important vulnerabilities that can't yet support a reliable rule |
+| **ATT&CK coverage map** | Which MITRE ATT&CK techniques the rules cover, viewable in ATT&CK Navigator |
+| **Threat actor profiles** | Sourced profiles of active groups: who they target, how they operate, and how to detect them |
+| **Weekly intelligence summaries** | Newly exploited vulnerabilities and ransomware leak-site trends, with our assessments |
 
-Everything is in [**detections-public**](https://github.com/Medina-Telemetry-Systems/detections-public).
+Rules, cards, advisories and the coverage map are in [**detections-public**](https://github.com/Medina-Telemetry-Systems/detections-public). Actor profiles and weekly summaries are in [**threat-intel-reports**](https://github.com/Medina-Telemetry-Systems/threat-intel-reports).
 
 ## Our standard
 
