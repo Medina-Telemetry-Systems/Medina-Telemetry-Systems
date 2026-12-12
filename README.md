@@ -33,6 +33,6 @@ Rules are drafted with AI assistance, then validated by automated tests and revi
 
 Former FBI Special Agent (counterintelligence and cyber investigations), Information System Security Specialist, and Cyber Threat Intelligence analyst, with 10 years across law enforcement, federal counterintelligence and cybersecurity. That includes numerous government contracts supporting the Intelligence Community and DoD. Specializes in turning threat intelligence and proof-of-concept exploit analysis into detection requirements and countermeasures, with a focus on Chinese and Russian state-sponsored threats.
 
-CISSP, plus CompTIA Security+, CySA+ and PenTest+, and eJPT.
+Certifications: CISSP, CompTIA Security+, CompTIA CySA+, CompTIA PenTest+ and eJPT.
 
 [LinkedIn](https://www.linkedin.com/in/uzoma-onwumere-160966273)
